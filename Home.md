@@ -137,9 +137,8 @@ if (!isset($_GET['code'])) {
         $owner = $client->getOwner();
 
         /**
-         * And from now on to be able to consult the protected resources.
-         * For example, to consult our list of products, we would send a
-         * request like the following:
+         * And from now on to be able to
+         * consult the protected resources.
          */
         $items = $client->post('/items');
 
