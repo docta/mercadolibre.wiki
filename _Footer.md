@@ -1,0 +1,1 @@
+Client developed by [Lucas Banegas](https://github.com/lucascono)
