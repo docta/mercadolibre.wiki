@@ -146,7 +146,7 @@ if (!isset($_GET['code'])) {
     /**
      * Failed to get the access token, the owner details or the items request.
      */
-    } catch (\League\OAuth2\Client\Provider\Exception\IdentityProviderException $e) {
+    } catch (\Docta\MercadoLibre\Exception\ClientException $e) {
 
         exit($e->getMessage());
 
