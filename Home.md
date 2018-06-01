@@ -245,6 +245,12 @@ Execute a custom request.
 Returns data from the owner of the token established to the client.
 It's similar to making the request `get('/users/me')`.
 
+## Server side flow
+
+In short, the authentication process of MercadoLibre through OAuth2, is as follows:
+
+![Server-Side Flow](http://mercadolibredevsite.s3.amazonaws.com/wp-content/uploads/2016/03/09145343/Flujo_ServerSide_eng.jpg)
+
 ## Other useful resources
 
 - [MercadoLibre PHP SDK / API](https://docta.github.io/mercadolibre)
