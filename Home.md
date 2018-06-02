@@ -140,7 +140,7 @@ if (!isset($_GET['code'])) {
          * And from now on to be able to
          * consult the protected resources.
          */
-        $items = $client->post('/items');
+        $items = $client->get('/sites');
 
     /**
      * Failed to get the access token, the owner details or the items request.
