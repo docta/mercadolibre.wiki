@@ -137,10 +137,10 @@ if (!isset($_GET['code'])) {
         $owner = $client->getOwner();
 
         /**
-         * And from now on to be able to
-         * consult the protected resources.
+         * And from now on to be able to consult the protected resources.
+         * The following example makes the same request as the `getOwner()` method.
          */
-        $items = $client->get('/sites');
+        $me = $client->get('/users/me');
 
     /**
      * Failed to get the access token, the owner details or the items request.
